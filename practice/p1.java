@@ -20,7 +20,15 @@ public class p1 {
         // ElectricityBill();
         // triangleType();
         // dayOfWeek();
-        VowelOrConsonant();
+        // VowelOrConsonant();
+        // printNumbers();
+        // countDown();
+        // sumOfN();
+        // sumEvenOdds();
+        // table();
+        // factorial();
+        // digitCount();
+        reverseNumber();
 
     }
 
@@ -273,6 +281,121 @@ public class p1 {
             }
         }
 
+    }
+
+    static void printNumbers() {
+
+        for (int n = 1; n <= 20; n++) {
+            System.out.print(n + " ");
+        }
+        System.out.println(" ");
+
+        int n = 1;
+        while (n <= 20) {
+            System.out.print(n + " ");
+            n++;
+        }
+
+    }
+
+    static void countDown() {
+
+        for (int number = 10; number > 0; number--) {
+            System.out.println(number);
+        }
+        System.out.println("Liftoff!");
+    }
+
+    static void sumOfN() {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter Number: ");
+        int number = sc.nextInt();
+        System.out.println(number);
+        int total = 0;
+
+        for (int i = 1; i <= number; i++) {
+            total += i;
+        }
+        System.out.println(total);
+    }
+
+    static void sumEvenOdds() {
+        int sumOfEven = 0;
+        int sumOfOdd = 0;
+
+        for (int i = 1; i <= 50; i++) {
+            if (i % 2 == 0) {
+                sumOfEven += i;
+            } else {
+                sumOfOdd += i;
+            }
+        }
+
+        System.out.println(sumOfEven + " " + sumOfOdd);
+    }
+
+    static void table() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the number: ");
+        int number = sc.nextInt();
+
+        for (int i = 1; i <= 10; i++) {
+            System.out.println(number + " * " + i + " = " + number * i);
+        }
+    }
+
+    static void factorial() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the number: ");
+        int number = sc.nextInt();
+        int factorial = 1;
+        if (number == 0) {
+            System.out.println("factorial of 0 is 1");
+        } else {
+            for (int i = 1; i <= number; i++) {
+                factorial = factorial * i;
+            }
+            System.out.println("factorial of " + number + " is " + factorial);
+        }
+    }
+
+    static void digitCount() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the number: ");
+        int number = sc.nextInt();
+
+        int count = 0;
+        // int updatedNumber = 0;
+        while (number > 0) {
+            count++;
+            number = number / 10;
+        }
+
+        System.out.println("count: " + count);
+    }
+
+    static void reverseNumber() {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the number: ");
+        int number = sc.nextInt();
+        int n = number;
+        int new_number = 0;
+
+        while (n > 0) {
+            new_number = new_number * 10 + (n % 10);
+
+            n = n / 10;
+
+        }
+        System.out.println("new Number: " + new_number);
+        // Palindrome
+        if (number == new_number) {
+            System.out.println("The number " + number + " palindrome");
+        }
+        else{
+            System.out.println("not a palindrome");
+        }
     }
 
 }
