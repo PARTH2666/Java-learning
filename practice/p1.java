@@ -28,7 +28,8 @@ public class p1 {
         // table();
         // factorial();
         // digitCount();
-        reverseNumber();
+        // reverseNumber();
+        pettern1();
 
     }
 
@@ -392,10 +393,33 @@ public class p1 {
         // Palindrome
         if (number == new_number) {
             System.out.println("The number " + number + " palindrome");
-        }
-        else{
+        } else {
             System.out.println("not a palindrome");
         }
     }
 
+    static void pettern1() {
+        int n = 5;
+
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= n - i + 1; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= n; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= i; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+
+    }
 }
