@@ -29,8 +29,10 @@ public class p1 {
         // factorial();
         // digitCount();
         // reverseNumber();
-        pettern1();
-
+        // pettern1();
+       System.out.println(max(5, 1));
+       System.out.println(max3(5, 1,8));
+      
     }
 
     static void temperature() {
@@ -421,5 +423,28 @@ public class p1 {
             System.out.println();
         }
 
+    }
+
+    static void greet(String name){
+        System.out.println("name: " + name);
+    }
+
+    static int square(int n){
+
+      return  n * n;
+    }
+
+    static boolean isEven(int n){
+       return n % 2 == 0;
+    }
+
+    static int max(int n1, int n2){
+        
+        return n1 >  n2 ? n1 : n2;
+    }
+
+    static  int max3(int n1, int n2, int n3){
+        
+        return  max(max(n1, n2), n3) ;
     }
 }
