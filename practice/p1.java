@@ -30,9 +30,11 @@ public class p1 {
         // digitCount();
         // reverseNumber();
         // pettern1();
-       System.out.println(max(5, 1));
-       System.out.println(max3(5, 1,8));
-      
+        // System.out.println(max(5, 1));
+        // System.out.println(max3(5, 1,8));
+        // printNumbersDown(8);
+        // printNumbersUp(8,1);
+        sumNumbers(100, 0);
     }
 
     static void temperature() {
@@ -425,26 +427,60 @@ public class p1 {
 
     }
 
-    static void greet(String name){
+    static void greet(String name) {
         System.out.println("name: " + name);
     }
 
-    static int square(int n){
+    static int square(int n) {
 
-      return  n * n;
+        return n * n;
     }
 
-    static boolean isEven(int n){
-       return n % 2 == 0;
+    static boolean isEven(int n) {
+        return n % 2 == 0;
     }
 
-    static int max(int n1, int n2){
-        
-        return n1 >  n2 ? n1 : n2;
+    static int max(int n1, int n2) {
+
+        return n1 > n2 ? n1 : n2;
     }
 
-    static  int max3(int n1, int n2, int n3){
-        
-        return  max(max(n1, n2), n3) ;
+    static int max3(int n1, int n2, int n3) {
+
+        return max(max(n1, n2), n3);
     }
+
+    static void printNumbersDown(int n) {
+        if (n >= 1) {
+            System.out.println("number: " + n);
+            printNumbersDown(n - 1);
+        } else {
+            System.out.println("Word Done!");
+        }
+
+    }
+
+    static void printNumbersUp(int n, int i) {
+
+        // int i = 1;
+        if (i <= n) {
+            System.out.println("number: " + i);
+            i++;
+            printNumbersUp(n, i);
+
+        } else {
+            System.out.println("Word Done!");
+        }
+    }
+
+    static int sumNumbers(int n, int total) {
+        if (n >= 1) {
+            sumNumbers(n - 1, total + n);
+            return total + n;
+        } else {
+            System.out.println("total: " + total);
+            return total + n ;
+        }
+    }
+
 }
