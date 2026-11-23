@@ -1,5 +1,6 @@
 
 // Temperature converter: convert 36.6 °C to Fahrenheit using F = C * 9 / 5 + 32. Use final for the constants where it makes sense.
+import java.util.Arrays;
 import java.util.Scanner;
 
 public class p1 {
@@ -34,7 +35,8 @@ public class p1 {
         // System.out.println(max3(5, 1,8));
         // printNumbersDown(8);
         // printNumbersUp(8,1);
-        sumNumbers(100, 0);
+        // sumNumbers(100, 0);
+        array();
     }
 
     static void temperature() {
@@ -479,8 +481,81 @@ public class p1 {
             return total + n;
         } else {
             System.out.println("total: " + total);
-            return total + n ;
+            return total + n;
         }
     }
 
+    static void array() {
+
+        // ==============================================================
+        int[] arr = new int[] { -20, 2, 3, 4, 5 , 9};
+        int[] arr1 = { 1, 2, 3, 6, 8 };
+        for (int i = 0; i < arr.length; i++) {
+            System.out.println(arr[i]);
+        }
+
+        System.out.println("Enhanced for loop: ");
+        for (int x : arr) {
+            System.out.println(x);
+        }
+
+        // ================================================================
+        int total = 0;
+        for (int x : arr) {
+            total += x;
+        }
+        double avg = (double) total / arr.length;
+        System.out.println("avg: " + avg + " total: " + total);
+
+        // ================================================================
+        int largest = arr[0];
+        int smallest = arr[0];
+        for (int x : arr) {
+            if (x > largest) {
+                largest = x;
+            } else if (x < smallest) {
+                smallest = x;
+            } else {
+                System.out.println("Ignore the element!!!");
+            }
+        }
+        System.out.println("smallest: " + smallest + " largest: " + largest);
+
+        // ================================================================
+
+        int evenNumber = 0;
+        for (int x : arr1) {
+            if (x % 2 == 0) {
+                evenNumber += 1;
+            }
+
+        }
+        System.out.println("evenNumber: " + evenNumber);
+
+        // ====================================================
+        int target = 9;
+        for (int i = 0; i < arr.length; i++) {
+           if(arr[i] == target){
+            System.out.println(i);
+            break;
+           }
+           else{
+            System.out.println("Not Found!");
+           }
+        }
+  
+        // ====================================================
+
+        int[] revered_array =  new int[arr.length];
+        for (int i = 0; i < arr.length; i++) {
+           revered_array[(arr.length - 1) - i] = arr[i];
+
+        }
+        System.out.println(Arrays.toString(revered_array));
+    }
+
+
 }
+
+
+
