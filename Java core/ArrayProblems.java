@@ -5,14 +5,6 @@ public class ArrayProblems {
         int[] arr = { 1, 8, 2, 9, 6, 3, 7 };
         int[] arr1 = { 1, 3, 2, 3, 3, 1, 9, 0, 1 };
 
-        // selectionSort(arr);
-        // bubbleSort(arr);
-        // System.out.println(Arrays.toString(arr));
-
-        // int value = binarySearch(arr1, 12);
-        // System.out.println("value: " + arr[value]);
-        // digitCounter(arr1);
-
         int[] new_array = new int[arr.length + arr1.length];
         int count = 0;
         for (int i = 0; i < new_array.length; i++) {
