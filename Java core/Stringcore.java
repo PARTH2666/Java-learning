@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 public class Stringcore {
     public static void main(String[] args) {
 
@@ -34,5 +36,47 @@ public class Stringcore {
             result += s.charAt(i);
         }
         System.out.println(result);
-    }
+
+        // split and join
+        String line = "apple,banana,cherry";
+        String[] array = line.split(",");
+        System.out.println(Arrays.toString(array));
+
+        for (String t : array) {
+            System.out.println("t: " + t);
+        }
+
+        // Splitting problems with space
+        String text = "I am learning  java";
+        System.out.println(text.split(" ").length);
+        System.out.println(text.split("\\s+").length);
+
+        System.out.println(Arrays.toString("a.b.c".split("\\.")));
+
+        // join
+        String text_join = String.join("-", "Java", "is", "Good");
+        System.out.println(text_join);
+
+        System.out.println(String.join(" ", array));
+
+        // campare to
+        String[] alpha = { "a", "c", "b", "e", "d" };
+        String[] sorted_alpha = new String[alpha.length];
+
+        for (int i = 0; i < alpha.length - 1; i++) {
+            int minIndex = i;
+            for (int j = i; j < alpha.length; j++) {
+                if (alpha[j].compareTo(alpha[minIndex]) < 0) {
+                    minIndex = j;
+                }
+                String temp = alpha[i];
+                alpha[i] = alpha[minIndex];
+                alpha[minIndex] = temp;
+            }
+        }
+        System.out.println(Arrays.toString(alpha));
+
+       
+  
+
 }
