@@ -76,7 +76,5 @@ public class Stringcore {
         }
         System.out.println(Arrays.toString(alpha));
 
-       
-  
-
+    }
 }
