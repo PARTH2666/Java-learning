@@ -76,5 +76,23 @@ public class Stringcore {
         }
         System.out.println(Arrays.toString(alpha));
 
+        // ===================================  StringBuilder and StringBuffer ====================================
+        StringBuilder sb = new StringBuilder("");
+
+        sb.append("Hello").append(0).append('A');
+        
+        // insert
+        sb.insert(0, ",");
+
+        // delete and deleteChartAt
+        sb.delete(0, 0);
+        sb.deleteCharAt(6);
+
+        // replace
+        sb.replace(0, 1, "java");
+
+        // reverse
+        sb.reverse();
+        System.out.println(sb);
     }
 }
